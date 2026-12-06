@@ -9,6 +9,7 @@ I built these myself on an isolated VirtualBox Internal Network (`labnet`), usin
 | Lab | Date | Focus |
 |-----|------|-------|
 | [Lab 01: AD, DNS, and domain join](./lab-01-ad-dns-domain-join/README.md) | December 6, 2026 | Build a DC, join a client, break DNS, and fix it |
+| [Lab 02: OUs, users, groups, and RSAT](./lab-02-ous-users-groups-rsat/README.md) | December 6, 2026 | Build a plant OU structure, create a user and group, and manage AD remotely with RSAT |
 
 ---
 
